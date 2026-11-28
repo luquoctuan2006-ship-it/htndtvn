@@ -1,0 +1,37 @@
+# Gradle build files
+.gradle/
+/build
+app/build/
+/captures
+
+# Local configuration file (contains SDK paths)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/shelf/
+
+# Built packages / artifacts
+*.apk
+*.aar
+*.aab
+
+# Native build folders
+.externalNativeBuild
+.cxx
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+*.hprof

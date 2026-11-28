@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Nhận Diện Tiền VN</string>
+
+    <!-- Scanner Screen -->
+    <string name="category_tag">ĐỒNG VIỆT</string>
+    <string name="scan_title">Nhận diện tiền</string>
+    <string name="scan_subtitle">Chụp rõ một tờ tiền để xem mệnh giá.</string>
+    <string name="camera_ready">Camera sẵn sàng</string>
+    <string name="frame_instruction">Đặt tờ tiền vào trong khung</string>
+    <string name="frame_subinstruction">Giữ máy thẳng và đủ ánh sáng</string>
+    <string name="supported_denominations">Hỗ trợ 9 mệnh giá: 1.000 đến 500.000 đồng</string>
+    <string name="btn_capture">Chụp nhận diện</string>
+    <string name="btn_gallery">Chọn ảnh từ thư viện</string>
+    <string name="disclaimer_authenticity">Không dùng để xác thực tiền thật / giả.</string>
+
+    <!-- Result Screen -->
+    <string name="result_title">Kết quả nhận diện</string>
+    <string name="label_denomination_header">MỆNH GIÁ TỜ TIỀN</string>
+    <string name="label_vietnam_dong">VIỆT NAM ĐỒNG</string>
+    <string name="info_result_disclaimer">Chỉ hỗ trợ nhận diện mệnh giá.\nKhông xác thực tiền thật / giả.</string>
+    <string name="btn_scan_another">Nhận diện tờ khác</string>
+    <string name="result_footer">Độ tin cậy: %1$d%%</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_scan">Nhận diện</string>
+    <string name="tab_history">Lịch sử</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Lịch sử nhận diện</string>
+    <string name="history_empty">Chưa có lịch sử nhận diện tiền nào.</string>
+    <string name="btn_clear_history">Xóa lịch sử</string>
+
+    <!-- Help Dialog -->
+    <string name="help_title">Hướng dẫn sử dụng</string>
+    <string name="help_content">1. Đặt tờ tiền phẳng trên bề mặt đủ ánh sáng.\n2. Đưa máy ảnh vuông góc với tờ tiền sao cho tiền nằm gọn trong khung.\n3. Nhấn "Chụp nhận diện" hoặc chọn ảnh từ thư viện để ứng dụng xử lý.</string>
+</resources>

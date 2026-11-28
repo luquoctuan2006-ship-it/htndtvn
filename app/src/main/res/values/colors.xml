@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Theme Colors -->
+    <color name="bg_app">#F5F7F4</color>
+    <color name="green_primary">#1E5C45</color>
+    <color name="green_primary_dark">#133D2E</color>
+    <color name="green_viewfinder_bg">#183E32</color>
+    <color name="green_viewfinder_badge_bg">#294C40</color>
+    <color name="green_result_bg">#E6EFE4</color>
+    <color name="green_accent">#207355</color>
+    <color name="green_text_dark">#123A2C</color>
+    <color name="green_tab_active_bg">#E4ECE1</color>
+    <color name="green_tab_active">#1E5C45</color>
+    <color name="tab_inactive">#748378</color>
+
+    <color name="card_white">#FFFFFF</color>
+    <color name="card_border">#E2E8E1</color>
+    <color name="info_bg">#EBF0EA</color>
+    <color name="info_text">#5B6A60</color>
+    <color name="reticle_green">#96BBA5</color>
+    <color name="status_green_dot">#4CAF50</color>
+</resources>
